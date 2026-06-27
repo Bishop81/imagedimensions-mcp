@@ -1,0 +1,40 @@
+{
+  "name": "imagedimensions-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that audits the images on any web page — natural vs rendered dimensions, oversized-image detection, and format breakdown. Powered by imagedimensions.com.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "imagedimensions-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "smoke": "node src/smoke.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "images",
+    "image-optimization",
+    "web-performance",
+    "core-web-vitals",
+    "lcp",
+    "accessibility"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "homepage": "https://imagedimensions.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bishop81/imagedimensions-mcp.git"
+  }
+}
