@@ -1,8 +1,8 @@
 {
   "name": "imagedimensions-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mcpName": "io.github.Bishop81/imagedimensions-mcp",
-  "description": "MCP server that audits the images on any web page — natural vs rendered dimensions, oversized-image detection, and format breakdown. Powered by imagedimensions.com.",
+  "description": "MCP server that audits the images on any web page \u2014 natural vs rendered dimensions, oversized-image detection, and format breakdown. Powered by imagedimensions.com.",
   "license": "MIT",
   "type": "module",
   "bin": {
